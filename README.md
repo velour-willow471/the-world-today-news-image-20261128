@@ -1,5 +1,9 @@
 # The World Today — Saturday 28 November 2026
 
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/velour-willow471/the-world-today-news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/velour-willow471/the-world-today-news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
 A one-page newspaper front page summing up the world news of
 **Saturday 28 November 2026**, built for the make.fun competition
 [`news-image-20261128`](https://make.fun/bounty/news-image-20261128).
